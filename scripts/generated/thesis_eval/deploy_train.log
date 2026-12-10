@@ -1,0 +1,8 @@
+[LightGBM] [Info] Number of positive: 7622, number of negative: 12552
+[LightGBM] [Info] Auto-choosing col-wise multi-threading, the overhead of testing was 0.922447 seconds.
+You can set `force_col_wise=true` to remove the overhead.
+[LightGBM] [Info] Total Bins 1149918
+[LightGBM] [Info] Number of data points in the train set: 20174, number of used features: 10000
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.500000 -> initscore=0.000000
+[LightGBM] [Info] Start training from score 0.000000
+Content model saved to D:\Code\2026-06-28_15-09-55_code\LLMCaching-Access-Log-Analysis - Copy\data\models\lgbm_content.pkl (20174 train, 4324 val, 10000 features, threshold=0.44, val_f1=0.9184)

@@ -1,0 +1,64 @@
+{
+  "dataset": "chYassine/WebAttack-CVSSMetrics",
+  "dedup": {
+    "input": 18508,
+    "unique_kept": 10693,
+    "duplicates_removed": 7776,
+    "conflicting_label_records_dropped": 39
+  },
+  "old_split_leakage": {
+    "test_records": 2790,
+    "test_in_train": 1346
+  },
+  "new_split_leakage_test_in_train": 0,
+  "splits": {
+    "train": {
+      "n": 7486,
+      "label": {
+        "1": 1439,
+        "0": 6047
+      },
+      "attack_type": {
+        "sqli": 824,
+        "normal": 6047,
+        "ssti": 357,
+        "file_upload": 74,
+        "lfi": 131,
+        "xss": 13,
+        "ssrf": 40
+      }
+    },
+    "validation": {
+      "n": 1605,
+      "label": {
+        "0": 1296,
+        "1": 309
+      },
+      "attack_type": {
+        "normal": 1296,
+        "sqli": 177,
+        "file_upload": 16,
+        "lfi": 28,
+        "ssti": 76,
+        "ssrf": 9,
+        "xss": 3
+      }
+    },
+    "test": {
+      "n": 1602,
+      "label": {
+        "0": 1296,
+        "1": 306
+      },
+      "attack_type": {
+        "normal": 1296,
+        "sqli": 176,
+        "ssti": 77,
+        "lfi": 28,
+        "file_upload": 15,
+        "ssrf": 8,
+        "xss": 2
+      }
+    }
+  }
+}

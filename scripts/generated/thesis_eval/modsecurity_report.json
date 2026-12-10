@@ -1,0 +1,98 @@
+{
+  "modsec_crs_pl1|webattack": {
+    "precision": 0.9964,
+    "recall": 0.8954,
+    "f1": 0.9432,
+    "fpr": 0.0008,
+    "accuracy": 0.9794,
+    "confusion": {
+      "tn": 1295,
+      "fp": 1,
+      "fn": 32,
+      "tp": 274
+    },
+    "status_codes": {
+      "400": 12,
+      "403": 275,
+      "502": 1315
+    },
+    "requests_per_s": 307.2,
+    "per_type_recall": {
+      "file_upload": 0.8667,
+      "lfi": 0.6071,
+      "sqli": 1.0,
+      "ssrf": 0.0,
+      "ssti": 0.8571,
+      "xss": 1.0
+    }
+  },
+  "modsec_crs_pl1|csic2010": {
+    "precision": 0.7236,
+    "recall": 0.4287,
+    "f1": 0.5384,
+    "fpr": 0.1557,
+    "accuracy": 0.6418,
+    "confusion": {
+      "tn": 1177,
+      "fp": 217,
+      "fn": 757,
+      "tp": 568
+    },
+    "status_codes": {
+      "403": 785,
+      "502": 1934
+    },
+    "requests_per_s": 289.7,
+    "per_type_recall": {
+      "attack": 0.4287
+    }
+  },
+  "modsec_crs_pl2|webattack": {
+    "precision": 0.8864,
+    "recall": 0.9183,
+    "f1": 0.9021,
+    "fpr": 0.0278,
+    "accuracy": 0.9619,
+    "confusion": {
+      "tn": 1260,
+      "fp": 36,
+      "fn": 25,
+      "tp": 281
+    },
+    "status_codes": {
+      "400": 12,
+      "403": 317,
+      "502": 1273
+    },
+    "requests_per_s": 284.3,
+    "per_type_recall": {
+      "file_upload": 1.0,
+      "lfi": 0.6071,
+      "sqli": 1.0,
+      "ssrf": 0.0,
+      "ssti": 0.9221,
+      "xss": 1.0
+    }
+  },
+  "modsec_crs_pl2|csic2010": {
+    "precision": 0.6939,
+    "recall": 0.4875,
+    "f1": 0.5727,
+    "fpr": 0.2044,
+    "accuracy": 0.6455,
+    "confusion": {
+      "tn": 1109,
+      "fp": 285,
+      "fn": 679,
+      "tp": 646
+    },
+    "status_codes": {
+      "403": 931,
+      "502": 1788
+    },
+    "requests_per_s": 247.2,
+    "per_type_recall": {
+      "attack": 0.4875
+    }
+  }
+}

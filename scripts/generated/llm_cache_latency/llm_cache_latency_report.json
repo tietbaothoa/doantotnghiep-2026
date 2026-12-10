@@ -1,0 +1,146 @@
+{
+  "input": "data/webattack_cvss/cache_stress.jsonl",
+  "records": 1291,
+  "modes": [
+    "no_cache",
+    "static",
+    "attack_aware"
+  ],
+  "llm_provider": "nvidia",
+  "embedding_provider": "nvidia",
+  "embedding_model": "nvidia/nvidia/llama-nemotron-embed-1b-v2",
+  "embedding_dims": 2048,
+  "context_source": "dataset_ground_truth_for_controlled_cache_policy",
+  "note": "This is a Stage-2 latency benchmark. It measures real LLM calls on cache miss/reject. It does not replace offline false-reuse evaluation.",
+  "summaries": {
+    "no_cache": {
+      "mode": "no_cache",
+      "total": 1291,
+      "cache_hits": 0,
+      "exact_hits": 0,
+      "semantic_hits": 0,
+      "policy_rejected": 0,
+      "cache_hit_rate": 0.0,
+      "llm_calls": 1291,
+      "llm_calls_saved": 0,
+      "llm_call_rate": 1.0,
+      "stage2_latency_ms": {
+        "mean": 14797.71,
+        "p50": 5936.82,
+        "p95": 62920.02,
+        "max": 383800.83
+      },
+      "lookup_latency_ms": {
+        "p50": null,
+        "p95": null
+      },
+      "llm_latency_ms_calls_only": {
+        "p50": 5936.81,
+        "p95": 62920.01
+      },
+      "effective_ttft_ms_cache_hits_zero": {
+        "p50": 5875.06,
+        "p95": 44625.77
+      },
+      "llm_ttft_ms_calls_only": {
+        "p50": 5875.06,
+        "p95": 44625.77
+      },
+      "tokens": {
+        "input_total": 884883,
+        "output_total": 149096,
+        "total": 1033979
+      },
+      "cache_reuse_mismatch": {
+        "count": 0,
+        "rate_over_hits": 0.0
+      }
+    },
+    "static": {
+      "mode": "static",
+      "total": 1291,
+      "cache_hits": 1193,
+      "exact_hits": 307,
+      "semantic_hits": 886,
+      "policy_rejected": 0,
+      "cache_hit_rate": 0.9241,
+      "llm_calls": 98,
+      "llm_calls_saved": 1193,
+      "llm_call_rate": 0.0759,
+      "stage2_latency_ms": {
+        "mean": 1763.8,
+        "p50": 343.65,
+        "p95": 5869.76,
+        "max": 190944.32
+      },
+      "lookup_latency_ms": {
+        "p50": 342.59,
+        "p95": 952.62
+      },
+      "llm_latency_ms_calls_only": {
+        "p50": 6784.26,
+        "p95": 110811.65
+      },
+      "effective_ttft_ms_cache_hits_zero": {
+        "p50": 0.0,
+        "p95": 5357.8
+      },
+      "llm_ttft_ms_calls_only": {
+        "p50": 6629.14,
+        "p95": 62905.8
+      },
+      "tokens": {
+        "input_total": 66735,
+        "output_total": 11181,
+        "total": 77916
+      },
+      "cache_reuse_mismatch": {
+        "count": 523,
+        "rate_over_hits": 0.4384
+      }
+    },
+    "attack_aware": {
+      "mode": "attack_aware",
+      "total": 1291,
+      "cache_hits": 983,
+      "exact_hits": 329,
+      "semantic_hits": 654,
+      "policy_rejected": 307,
+      "cache_hit_rate": 0.7614,
+      "llm_calls": 308,
+      "llm_calls_saved": 983,
+      "llm_call_rate": 0.2386,
+      "stage2_latency_ms": {
+        "mean": 2840.27,
+        "p50": 349.73,
+        "p95": 9017.76,
+        "max": 204468.87
+      },
+      "lookup_latency_ms": {
+        "p50": 348.05,
+        "p95": 1026.89
+      },
+      "llm_latency_ms_calls_only": {
+        "p50": 5255.97,
+        "p95": 30362.88
+      },
+      "effective_ttft_ms_cache_hits_zero": {
+        "p50": 0.0,
+        "p95": 7949.68
+      },
+      "llm_ttft_ms_calls_only": {
+        "p50": 5238.11,
+        "p95": 23125.14
+      },
+      "tokens": {
+        "input_total": 242819,
+        "output_total": 34381,
+        "total": 277200
+      },
+      "cache_reuse_mismatch": {
+        "count": 343,
+        "rate_over_hits": 0.3489
+      }
+    }
+  }
+}

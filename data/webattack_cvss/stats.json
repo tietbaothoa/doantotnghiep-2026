@@ -1,0 +1,25 @@
+{
+  "dataset": "chYassine/WebAttack-CVSSMetrics",
+  "total": 18560,
+  "parse_success": 18550,
+  "parse_failures": 10,
+  "parse_rate": 0.9995,
+  "label_distribution": {
+    "0": 10000,
+    "1": 8560
+  },
+  "attack_type_distribution": {
+    "normal": 10000,
+    "ssti": 2105,
+    "sqli": 1706,
+    "ssrf": 576,
+    "lfi": 3088,
+    "file_upload": 437,
+    "xss": 648
+  },
+  "splits": {
+    "train": 12989,
+    "validation": 2781,
+    "test": 2790
+  }
+}

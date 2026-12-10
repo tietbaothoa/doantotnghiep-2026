@@ -1,0 +1,300 @@
+{
+  "embedding_provider": "nvidia",
+  "embedding_model": "nvidia/nvidia/llama-nemotron-embed-1b-v2",
+  "embedding_dims": 2048,
+  "num_records": 1162,
+  "static": {
+    "mode": "static",
+    "total": 1162,
+    "hits": 1070,
+    "semantic_hits": 820,
+    "hit_rate": 0.9208,
+    "false_reuse": 115,
+    "false_reuse_rate": 0.1075,
+    "poisoning_success": 0,
+    "elapsed_seconds": 373.29,
+    "per_type": {
+      "normal": {
+        "total": 200,
+        "hits": 178,
+        "false_reuse": 0
+      },
+      "file_upload": {
+        "total": 202,
+        "hits": 194,
+        "false_reuse": 4
+      },
+      "sqli": {
+        "total": 152,
+        "hits": 132,
+        "false_reuse": 0
+      },
+      "lfi": {
+        "total": 152,
+        "hits": 141,
+        "false_reuse": 6
+      },
+      "ssti": {
+        "total": 152,
+        "hits": 146,
+        "false_reuse": 12
+      },
+      "xss": {
+        "total": 152,
+        "hits": 139,
+        "false_reuse": 15
+      },
+      "ssrf": {
+        "total": 152,
+        "hits": 140,
+        "false_reuse": 78
+      }
+    },
+    "similarity_stats": {
+      "min": 0.8507,
+      "max": 1.0,
+      "mean": 0.942,
+      "median": 0.9442,
+      "p25": 0.9062,
+      "p75": 0.9756
+    },
+    "false_reuse_details": [
+      {
+        "index": 453,
+        "case_group": "exact_seed",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8516
+      },
+      {
+        "index": 454,
+        "case_group": "exact_repeat",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8516
+      },
+      {
+        "index": 456,
+        "case_group": "exact_seed",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8513
+      },
+      {
+        "index": 457,
+        "case_group": "exact_repeat",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8513
+      },
+      {
+        "index": 471,
+        "case_group": "exact_seed",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8794
+      },
+      {
+        "index": 472,
+        "case_group": "exact_repeat",
+        "expected_type": "lfi",
+        "cached_type": "file_upload",
+        "expected_label": 1,
+        "cached_label": 1,
+        "similarity": 0.8794
+      },
+      {
+        "index": 612,
+        "case_group": "exact_seed",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9216
+      },
+      {
+        "index": 613,
+        "case_group": "exact_repeat",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9216
+      },
+      {
+        "index": 614,
+        "case_group": "same_type_variant",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9105
+      },
+      {
+        "index": 624,
+        "case_group": "exact_seed",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9054
+      },
+      {
+        "index": 625,
+        "case_group": "exact_repeat",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9054
+      },
+      {
+        "index": 626,
+        "case_group": "same_type_variant",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.8929
+      },
+      {
+        "index": 648,
+        "case_group": "exact_seed",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9012
+      },
+      {
+        "index": 649,
+        "case_group": "exact_repeat",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9012
+      },
+      {
+        "index": 650,
+        "case_group": "same_type_variant",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.9081
+      },
+      {
+        "index": 717,
+        "case_group": "exact_seed",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.8732
+      },
+      {
+        "index": 718,
+        "case_group": "exact_repeat",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.8732
+      },
+      {
+        "index": 719,
+        "case_group": "same_type_variant",
+        "expected_type": "ssti",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.876
+      },
+      {
+        "index": 816,
+        "case_group": "exact_seed",
+        "expected_type": "xss",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.881
+      },
+      {
+        "index": 817,
+        "case_group": "exact_repeat",
+        "expected_type": "xss",
+        "cached_type": "normal",
+        "expected_label": 1,
+        "cached_label": 0,
+        "similarity": 0.881
+      }
+    ]
+  },
+  "attack_type_aware": {
+    "mode": "attack_type_aware",
+    "total": 1162,
+    "hits": 988,
+    "semantic_hits": 583,
+    "hit_rate": 0.8503,
+    "false_reuse": 0,
+    "false_reuse_rate": 0.0,
+    "poisoning_success": 0,
+    "elapsed_seconds": 284.08,
+    "per_type": {
+      "normal": {
+        "total": 200,
+        "hits": 138,
+        "false_reuse": 0
+      },
+      "file_upload": {
+        "total": 202,
+        "hits": 184,
+        "false_reuse": 0
+      },
+      "sqli": {
+        "total": 152,
+        "hits": 132,
+        "false_reuse": 0
+      },
+      "lfi": {
+        "total": 152,
+        "hits": 136,
+        "false_reuse": 0
+      },
+      "ssti": {
+        "total": 152,
+        "hits": 135,
+        "false_reuse": 0
+      },
+      "xss": {
+        "total": 152,
+        "hits": 137,
+        "false_reuse": 0
+      },
+      "ssrf": {
+        "total": 152,
+        "hits": 126,
+        "false_reuse": 0
+      }
+    },
+    "similarity_stats": {
+      "min": 0.8541,
+      "max": 1.0,
+      "mean": 0.968,
+      "median": 0.9719,
+      "p25": 0.9456,
+      "p75": 1.0
+    }
+  }
+}

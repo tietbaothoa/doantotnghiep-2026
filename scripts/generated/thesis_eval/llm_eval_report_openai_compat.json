@@ -1,0 +1,136 @@
+{
+  "provider": "openai_compat",
+  "model": "deepseek-v4-flash",
+  "datasets": {
+    "webattack": {
+      "n_test": 1602,
+      "flagged_by_stage1": 302,
+      "llm_call_rate_system": 0.1885,
+      "llm_call_rate_llm_only": 1.0,
+      "llm_only_vs_system": {
+        "n": 200,
+        "missing": 0,
+        "llm_only": {
+          "precision": 1.0,
+          "recall": 0.96,
+          "f1": 0.9796,
+          "fpr": 0.0,
+          "accuracy": 0.98,
+          "confusion": {
+            "tn": 100,
+            "fp": 0,
+            "fn": 4,
+            "tp": 96
+          }
+        },
+        "system_stage1_same_sample": {
+          "precision": 1.0,
+          "recall": 0.97,
+          "f1": 0.9848,
+          "fpr": 0.0,
+          "accuracy": 0.985,
+          "confusion": {
+            "tn": 100,
+            "fp": 0,
+            "fn": 3,
+            "tp": 97
+          }
+        },
+        "latency_ms_p50": 1475.8,
+        "latency_ms_p95": 61957.3,
+        "tokens_in_per_call": 501.5,
+        "tokens_out_per_call": 116.4
+      },
+      "stage2": {
+        "n": 150,
+        "verdict_agrees_with_ground_truth": 0.9867,
+        "stage1_false_positives_in_sample": 0,
+        "of_which_llm_said_normal": 0,
+        "attack_type_accuracy": 0.6533,
+        "attack_type_n": 150,
+        "attack_type_pairs": {
+          "sqli->sqli": 86,
+          "ssti->sqli": 35,
+          "lfi->lfi": 9,
+          "file_upload->lfi": 8,
+          "lfi->rce": 5,
+          "ssti->ssti": 2,
+          "lfi->normal": 1,
+          "xss->xss": 1,
+          "lfi->file_upload": 1,
+          "ssrf->normal": 1,
+          "file_upload->rce": 1
+        },
+        "severity": {
+          "high": 144,
+          "critical": 3,
+          "low": 2,
+          "medium": 1
+        },
+        "latency_ms_p50": 3825.1,
+        "latency_ms_p95": 65261.0,
+        "tokens_in_per_call": 649.2,
+        "tokens_out_per_call": 157.0
+      }
+    },
+    "csic2010": {
+      "n_test": 2719,
+      "flagged_by_stage1": 1143,
+      "llm_call_rate_system": 0.4204,
+      "llm_call_rate_llm_only": 1.0,
+      "llm_only_vs_system": {
+        "n": 200,
+        "missing": 0,
+        "llm_only": {
+          "precision": 1.0,
+          "recall": 0.21,
+          "f1": 0.3471,
+          "fpr": 0.0,
+          "accuracy": 0.605,
+          "confusion": {
+            "tn": 100,
+            "fp": 0,
+            "fn": 79,
+            "tp": 21
+          }
+        },
+        "system_stage1_same_sample": {
+          "precision": 1.0,
+          "recall": 0.87,
+          "f1": 0.9305,
+          "fpr": 0.0,
+          "accuracy": 0.935,
+          "confusion": {
+            "tn": 100,
+            "fp": 0,
+            "fn": 13,
+            "tp": 87
+          }
+        },
+        "latency_ms_p50": 3380.6,
+        "latency_ms_p95": 64955.0,
+        "tokens_in_per_call": 547.3,
+        "tokens_out_per_call": 117.2
+      },
+      "stage2": {
+        "n": 150,
+        "verdict_agrees_with_ground_truth": 0.3733,
+        "stage1_false_positives_in_sample": 2,
+        "of_which_llm_said_normal": 2,
+        "attack_type_accuracy": null,
+        "attack_type_n": 0,
+        "attack_type_pairs": {},
+        "severity": {
+          "high": 40,
+          "low": 97,
+          "medium": 10,
+          "critical": 3
+        },
+        "latency_ms_p50": 4134.0,
+        "latency_ms_p95": 66630.3,
+        "tokens_in_per_call": 598.0,
+        "tokens_out_per_call": 142.4
+      }
+    }
+  }
+}

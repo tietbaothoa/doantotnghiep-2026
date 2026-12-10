@@ -1,0 +1,44 @@
+{
+  "parse_failures": [
+    {
+      "index": 1687,
+      "raw": "dawn13.cs.berkeley.edu 1995-08-04T03:37:28+00:00 \"GET :/facilities/tour.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 2780,
+      "raw": "piweba1y.prodigy.com 1995-08-06T22:41:02+00:00 \"GET /h.../apollo-13info.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 4804,
+      "raw": "128.111.114.165 1995-08-17T21:18:25+00:00 \"GET wais://wais.oit.unc.edu:210/recipes HTTP/1.0\" 404"
+    },
+    {
+      "index": 5478,
+      "raw": "dawn13.cs.berkeley.edu 1995-08-04T03:37:28+00:00 \"GET :/facilities/tour.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 7794,
+      "raw": "dawn13.cs.berkeley.edu 1995-08-04T03:09:58+00:00 \"GET :// HTTP/1.0\" 404"
+    },
+    {
+      "index": 8639,
+      "raw": "dawn13.cs.berkeley.edu 1995-08-04T03:09:58+00:00 \"GET :// HTTP/1.0\" 404"
+    },
+    {
+      "index": 14158,
+      "raw": "piweba1y.prodigy.com 1995-08-06T22:41:02+00:00 \"GET /h.../apollo-13info.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 17289,
+      "raw": "player.sea.sikorsky.com 1995-08-15T07:22:36+00:00 \"GET /.../liftoff.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 17320,
+      "raw": "player.sea.sikorsky.com 1995-08-15T07:22:36+00:00 \"GET /.../liftoff.html HTTP/1.0\" 404"
+    },
+    {
+      "index": 18044,
+      "raw": "128.111.114.165 1995-08-17T21:18:25+00:00 \"GET wais://wais.oit.unc.edu:210/recipes HTTP/1.0\" 404"
+    }
+  ]
+}

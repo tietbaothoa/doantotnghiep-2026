@@ -1,0 +1,73 @@
+{
+  "telerik": {
+    "cve": "CVE-2019-18935",
+    "description": "Telerik UI for ASP.NET AJAX deserialization vulnerability allowing remote code execution",
+    "paths": [
+      "/Telerik.Web.UI.WebResource.axd",
+      "/Telerik.Web.UI.DialogHandler.aspx"
+    ],
+    "params": [
+      "dp=",
+      "dialogName="
+    ],
+    "severity": "critical",
+    "cvss": 9.8,
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2019-18935",
+      "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization"
+    ]
+  },
+  "liferay": {
+    "cve": "CVE-2020-7961",
+    "description": "Liferay Portal Java deserialization RCE via JSON web services",
+    "paths": [
+      "/api/jsonws",
+      "/c/portal/json_service",
+      "/api/jsonws/invoke"
+    ],
+    "params": [
+      "cmd=",
+      "serviceEntryPoint="
+    ],
+    "severity": "critical",
+    "cvss": 9.8,
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2020-7961",
+      "https://portal.liferay.dev/2020/03/06/ce-ga6-deserialization"
+    ]
+  },
+  "log4shell": {
+    "cve": "CVE-2021-44228",
+    "description": "Apache Log4j2 JNDI injection allowing remote code execution via crafted log messages",
+    "paths": [],
+    "params": [],
+    "patterns_in_any_field": [
+      "${jndi:ldap://",
+      "${jndi:rmi://",
+      "${jndi:dns://",
+      "${${lower:j}ndi:",
+      "${${::-j}${::-n}${::-d}${::-i}:"
+    ],
+    "severity": "critical",
+    "cvss": 10.0,
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
+      "https://logging.apache.org/log4j/2.x/security.html"
+    ]
+  },
+  "spring4shell": {
+    "cve": "CVE-2022-22965",
+    "description": "Spring Framework RCE via data binding with ClassLoader manipulation",
+    "paths": [],
+    "params": [
+      "class.module.classLoader",
+      "class.module.classLoader.resources.context.parent.pipeline"
+    ],
+    "severity": "critical",
+    "cvss": 9.8,
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2022-22965",
+      "https://spring.io/blog/2022/03/31/spring-framework-rce-early-announcement"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# Secrets
+.env
+.env.bak*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Large files (> GitHub 100MB limit)
+data/scale_logs/scale_1000000.log

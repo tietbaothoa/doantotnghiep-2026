@@ -1,0 +1,51 @@
+{
+  "dataset": "HTTP DATASET CSIC 2010",
+  "parsed_per_file": {
+    "normalTrafficTraining.txt": 36000,
+    "normalTrafficTest.txt": 36000,
+    "anomalousTrafficTest.txt": 25065
+  },
+  "dedup": {
+    "input": 97065,
+    "unique_kept": 18126,
+    "duplicates_removed": 66680,
+    "conflicting_label_records_dropped": 12259
+  },
+  "new_split_leakage_test_in_train": 0,
+  "post_with_body": 228,
+  "splits": {
+    "train": {
+      "n": 12688,
+      "label": {
+        "0": 6505,
+        "1": 6183
+      },
+      "attack_type": {
+        "normal": 6505,
+        "attack": 6183
+      }
+    },
+    "validation": {
+      "n": 2719,
+      "label": {
+        "1": 1325,
+        "0": 1394
+      },
+      "attack_type": {
+        "attack": 1325,
+        "normal": 1394
+      }
+    },
+    "test": {
+      "n": 2719,
+      "label": {
+        "0": 1394,
+        "1": 1325
+      },
+      "attack_type": {
+        "normal": 1394,
+        "attack": 1325
+      }
+    }
+  }
+}

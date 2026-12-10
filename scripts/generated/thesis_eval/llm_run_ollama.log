@@ -1,0 +1,5 @@
+webattack->webattack: test=1602 uncertain=51 (sent 51) confident_attack=297
+csic2010->csic2010: test=2726 uncertain=382 (sent 150) confident_attack=1129
+webattack->csic2010: test=2726 uncertain=623 (sent 150) confident_attack=63
+csic2010->webattack: test=1602 uncertain=35 (sent 35) confident_attack=1567
+LLM jobs: 586 total, 586 to run, provider=ollama, workers=2

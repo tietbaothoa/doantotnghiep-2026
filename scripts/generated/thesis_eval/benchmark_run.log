@@ -1,0 +1,17 @@
+== webattack
+  rules            P=0.8720 R=0.9575 F1=0.9128 FPR=0.0332 ms/line=1.0577
+  logreg           P=1.0000 R=0.9641 F1=0.9817 FPR=0.0000 ms/line=0.1828
+  linear_svm       P=1.0000 R=0.9706 F1=0.9851 FPR=0.0000 ms/line=0.1824
+  random_forest    P=0.9934 R=0.9771 F1=0.9852 FPR=0.0015 ms/line=0.2138
+  lightgbm         P=0.9934 R=0.9771 F1=0.9852 FPR=0.0015 ms/line=0.1845
+  rules+lightgbm   P=0.9901 R=0.9771 F1=0.9836 FPR=0.0023 ms/line=1.2422
+== csic2010
+  rules            P=0.7023 R=0.3668 F1=0.4819 FPR=0.1478 ms/line=1.7536
+  logreg           P=0.9295 R=0.8551 F1=0.8907 FPR=0.0617 ms/line=0.3456
+  linear_svm       P=0.9201 R=0.8868 F1=0.9032 FPR=0.0732 ms/line=0.3454
+  random_forest    P=0.9323 R=0.8725 F1=0.9014 FPR=0.0603 ms/line=0.4082
+  lightgbm         P=0.9785 R=0.8596 F1=0.9152 FPR=0.0179 ms/line=0.3477
+  rules+lightgbm   P=0.9886 R=0.8528 F1=0.9157 FPR=0.0093 ms/line=2.1013
+  cross webattack->csic2010: rules F1=0.4819, lightgbm F1=0.0769, rules+lightgbm F1=0.0825
+  cross csic2010->webattack: rules F1=0.9128, lightgbm F1=0.3213, rules+lightgbm F1=0.3214
+saved D:\Code\2026-06-28_15-09-55_code\LLMCaching-Access-Log-Analysis - Copy\scripts\generated\thesis_eval\benchmark_report.json

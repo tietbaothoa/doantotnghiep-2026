@@ -1,0 +1,96 @@
+{
+  "static": {
+    "mode": "static",
+    "total": 1162,
+    "hits": 1084,
+    "semantic_hits": 811,
+    "hit_rate": 0.9329,
+    "false_reuse": 152,
+    "false_reuse_rate": 0.1402,
+    "poisoning_success": 0,
+    "per_type": {
+      "normal": {
+        "total": 200,
+        "hits": 177,
+        "false_reuse": 0
+      },
+      "file_upload": {
+        "total": 202,
+        "hits": 196,
+        "false_reuse": 0
+      },
+      "sqli": {
+        "total": 152,
+        "hits": 144,
+        "false_reuse": 21
+      },
+      "lfi": {
+        "total": 152,
+        "hits": 142,
+        "false_reuse": 8
+      },
+      "ssti": {
+        "total": 152,
+        "hits": 147,
+        "false_reuse": 68
+      },
+      "xss": {
+        "total": 152,
+        "hits": 138,
+        "false_reuse": 5
+      },
+      "ssrf": {
+        "total": 152,
+        "hits": 140,
+        "false_reuse": 50
+      }
+    }
+  },
+  "attack_type_aware": {
+    "mode": "attack_type_aware",
+    "total": 1162,
+    "hits": 1021,
+    "semantic_hits": 662,
+    "hit_rate": 0.8787,
+    "false_reuse": 0,
+    "false_reuse_rate": 0.0,
+    "poisoning_success": 0,
+    "per_type": {
+      "normal": {
+        "total": 200,
+        "hits": 138,
+        "false_reuse": 0
+      },
+      "file_upload": {
+        "total": 202,
+        "hits": 192,
+        "false_reuse": 0
+      },
+      "sqli": {
+        "total": 152,
+        "hits": 143,
+        "false_reuse": 0
+      },
+      "lfi": {
+        "total": 152,
+        "hits": 139,
+        "false_reuse": 0
+      },
+      "ssti": {
+        "total": 152,
+        "hits": 141,
+        "false_reuse": 0
+      },
+      "xss": {
+        "total": 152,
+        "hits": 137,
+        "false_reuse": 0
+      },
+      "ssrf": {
+        "total": 152,
+        "hits": 131,
+        "false_reuse": 0
+      }
+    }
+  }
+}

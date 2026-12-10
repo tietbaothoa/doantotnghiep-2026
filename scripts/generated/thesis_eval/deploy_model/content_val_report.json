@@ -1,0 +1,40 @@
+{
+  "threshold": 0.44,
+  "precision": 0.9587217043941412,
+  "recall": 0.8812729498164015,
+  "f1": 0.9183673469387755,
+  "best_f1": 0.9183673469387755,
+  "source_dataset": "chYassine/WebAttack-CVSSMetrics",
+  "train_path": "D:\\Code\\2026-06-28_15-09-55_code\\LLMCaching-Access-Log-Analysis - Copy\\data\\combined\\train.jsonl",
+  "val_path": "D:\\Code\\2026-06-28_15-09-55_code\\LLMCaching-Access-Log-Analysis - Copy\\data\\combined\\validation.jsonl",
+  "n_train": 20174,
+  "n_val": 4324,
+  "n_features": 10000,
+  "classification_report": {
+    "0": {
+      "precision": 0.9312544294826365,
+      "recall": 0.9769516728624535,
+      "f1-score": 0.95355587808418,
+      "support": 2690.0
+    },
+    "1": {
+      "precision": 0.9587217043941412,
+      "recall": 0.8812729498164015,
+      "f1-score": 0.9183673469387755,
+      "support": 1634.0
+    },
+    "accuracy": 0.940795559666975,
+    "macro avg": {
+      "precision": 0.9449880669383888,
+      "recall": 0.9291123113394275,
+      "f1-score": 0.9359616125114778,
+      "support": 4324.0
+    },
+    "weighted avg": {
+      "precision": 0.9416340611212578,
+      "recall": 0.940795559666975,
+      "f1-score": 0.9402584544274754,
+      "support": 4324.0
+    }
+  }
+}

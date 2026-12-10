@@ -1,0 +1,27 @@
+[OpenAICompatLLM] Using model: deepseek-v4-flash
+webattack: test=1602 flagged=302 llm_only=200 stage2=150
+csic2010: test=2719 flagged=1143 llm_only=200 stage2=150
+LLM jobs: 700 total, 350 to run, provider=openai_compat, workers=4
+  20/350  0.2 min  eta 3.9 min
+  40/350  1.5 min  eta 11.6 min
+  60/350  2.8 min  eta 13.4 min
+  80/350  3.9 min  eta 13.3 min
+  100/350  5.3 min  eta 13.2 min
+  120/350  6.4 min  eta 12.3 min
+  140/350  7.7 min  eta 11.6 min
+  160/350  9.6 min  eta 11.4 min
+  180/350  10.8 min  eta 10.2 min
+  200/350  12.2 min  eta 9.1 min
+  220/350  13.7 min  eta 8.1 min
+  240/350  15.1 min  eta 6.9 min
+  260/350  16.8 min  eta 5.8 min
+  280/350  18.0 min  eta 4.5 min
+  300/350  19.5 min  eta 3.3 min
+  320/350  20.8 min  eta 1.9 min
+  340/350  22.0 min  eta 0.6 min
+  350/350  23.2 min  eta 0.0 min
+== webattack: LLM-only F1=0.9796 FPR=0.0000 | system F1=0.9848 (n=200)
+   stage2 n=150 type_acc=0.6533 agree=0.9867 FP->normal 0/0 p50=3825.1 ms
+== csic2010: LLM-only F1=0.3471 FPR=0.0000 | system F1=0.9305 (n=200)
+   stage2 n=150 type_acc=None agree=0.3733 FP->normal 2/2 p50=4134.0 ms
+saved D:\Code\2026-06-28_15-09-55_code\LLMCaching-Access-Log-Analysis - Copy\scripts\generated\thesis_eval\llm_eval_report_openai_compat.json
